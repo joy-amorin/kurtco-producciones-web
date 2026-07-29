@@ -40,6 +40,15 @@ export const eventos = [
     descripcion: "21 hs",
     foto: "/eventos-fotos/montevideo-enchufado-3.jpeg",
   },
+  {
+    nombre: "Rock Vivo",
+    fecha: "2026-08-8",
+    banda: " Lapso, Buick8, Pólvora en chimagos",
+    lugar: "Tazu bar cultural-Canelones782 ",
+    descripcion: "21 hs",
+    foto: "/eventos-fotos/rock-vivo.jpeg",
+  },
+
 
 
 
