@@ -24,24 +24,31 @@ export default function RetroalcanceBanda() {
          <div className="w-full lg:w-1/2 flex flex-col justify-start">
           <h1 className="text-3xl sm:text-4xl md:text-4xl lg:text-3xl xl:text-4xl font-black text-red-600 mb-3">Retroalcance</h1>
           
-             <p className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
-            Retroalcance es el proyecto de Sebastián Melgarejo, nacido a fines de 2023 como una forma de canalizar 
-            su búsqueda musical personal. Desde muy joven, Sebastián formó parte de distintas bandas y colectivos 
-            creativos, explorando con pasión la composición, los arreglos y el trabajo con instrumentos.
-          </p>
-          <p className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
-           La banda combina pop rock con letras íntimas, pasajes de imaginación narrativa y sensibilidad social. Las canciones 
-           nacen de la guitarra acústica y se desarrollan a través del tiempo y la emoción hasta encontrar su forma definitiva.
-          </p>
+            <p className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
+              Sebastian Melgarejo es un autor y compositor uruguayo. 
+              Su proyecto RETRO ALCANCE como nombre artístico nace a ﬁnes de 2023 como una forma de canalizar su 
+              búsqueda musical personal.
+              RETRO ALCANCE combina el pop rock con letras íntimas, pasajes de imaginación narrativa y 
+              sensibilidad social. Las canciones nacen desde la guitarra acústica, su instrumento favorito y 
+              crecen a través del tiempo y la emoción.
+            </p>
+              <p className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
+              La banda propone un sonido pop rock directo, melódico y sincero. 
+              El proyecto busca conmover sin artiﬁcios, conﬁando en la emoción, la palabra y el ritmo 
+              como ejes de su identidad.
+              </p>
 
         
            <p className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
             Integrantes:</p> 
             <ul className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
-              <li>Sebastían Melgarejo: voz guitarra y teclado</li>
-              <li>Diego Walter: batería</li>
-              <li>Sergio Alqueres: guitarra</li>
-              <li>Leonardo Villalba: bajo</li>
+              <li>Sergio Alqueres: guitarra eléctrica/coros</li>
+              <li>Enzo Coppola: batería</li>
+              <li>Mauricio Gonzalvez: percusión/coros</li>
+              <li>Agustín Herrera: teclados/sintetizador</li>
+              <li>Leonardo Villalba: bajo/coros</li>
+              <li>Federico Zavadszky: guitarra eléctrica</li>
+              <li>Sebastián Melgarejo: voz/guitarra eléctrica/guitarra acústica</li>
             </ul>
 
 

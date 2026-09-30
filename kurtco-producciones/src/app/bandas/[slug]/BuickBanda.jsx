@@ -29,18 +29,22 @@ export default function Buickbanda() {
             El grupo continúa recorriendo Montevideo y el interior del país con su potente propuesta en vivo.
           </p>
             <p className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
-           Su trabajo discográfico y audiovisual incluye grabaciones en Lulú Records (Montevideo, 2017),
-            Estudios ION (Buenos Aires, 2020), los EP’s Ecos de otro mañana (2021), Despertar del caos (2021),
+              Su trabajo discográfico y audiovisual incluye grabaciones en Lulú Records (Montevideo, 2017),
+             Estudios ION (Buenos Aires, 2020), los EP’s Ecos de otro mañana (2021), Despertar del caos (2021),
              Cultura descartable (2022) y la sesión en vivo DINO - MANDRAKE por Buick 8 (2024), con versiones 
              de Gaston Ciarlo “Dino” y Alberto Wolf. Con producción de Sebastián Peralta en los dos últimos EP’s, 
              las grabaciones incluyen videoclips que acompañan casi todas las canciones.
           </p>
 
-            <p className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
-           Integrada por Sebastián Elizalde (voz y guitarras acústicas), Matías Grunullú y Joaquín Clavijo 
-           (guitarras y coros), Inder Pais (bajo) y Pablo Grimón (batería), Buick 8 combina una base firme 
-           con guitarras expresivas y letras que retratan escenas cotidianas con fuerza y sensibilidad.
-          </p>
+            
+           <p className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
+            Integrantes:</p> 
+            <ul className="text-sm sm:text-base md:text-base lg:text-sm xl:text-lg leading-relaxed text-[#f4f4f4] mb-3">
+              <li>Sebastián Elizalde: voz</li>
+              <li>Matías Grunullú: guitarra/coros</li>
+              <li>Inder Pais: bajo</li>
+              <li>Pablo Grimón: batería</li>
+            </ul>
 
           {/* Links */}
           <div className="flex flex-wrap gap-4 mb-10">
