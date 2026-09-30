@@ -1,6 +1,5 @@
 import Link from "next/link";
 import BuickBanda from "./BuickBanda";
-import ZapaBanda from "./ZapaBanda";
 import SalioLaFotoBanda from "./SalioLaFotoBanda"
 import JohnnyMoonBanda from "./JohnnyMoonBanda"
 import RetroalcanceBanda from "./RetroalcanceBanda"
@@ -9,7 +8,6 @@ import BorgiaBanda from "./BorgiaBanda"
 
 const bandasMap = {
   "buick-8": BuickBanda,
-  "la-zapa": ZapaBanda,
   "salio-la-foto": SalioLaFotoBanda,
   "johnny-moon": JohnnyMoonBanda,
   "retroalcance": RetroalcanceBanda,
