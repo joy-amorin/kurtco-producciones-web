@@ -5,6 +5,7 @@ import JohnnyMoonBanda from "./JohnnyMoonBanda"
 import RetroalcanceBanda from "./RetroalcanceBanda"
 import MancusoLasMalasLenguasBanda from "./MancusoLasMalasLenguasBanda"
 import BorgiaBanda from "./BorgiaBanda"
+import LosLunesNoExistenBanda from "./LosLunesNoExistenBanda"
 
 const bandasMap = {
   "buick-8": BuickBanda,
@@ -12,7 +13,8 @@ const bandasMap = {
   "johnny-moon": JohnnyMoonBanda,
   "retroalcance": RetroalcanceBanda,
   "mancuso-y-las-malas-lenguas": MancusoLasMalasLenguasBanda,
-  "borgia": BorgiaBanda
+  "borgia": BorgiaBanda,
+  "los-lunes-no-existen": LosLunesNoExistenBanda
 };
 
 export default async function BandDetail({ params }) {

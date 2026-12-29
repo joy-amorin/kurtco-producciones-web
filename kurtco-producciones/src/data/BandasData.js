@@ -43,5 +43,13 @@ export const bandas = [
   
     },
 
+     {
+      nombre: "Los lunes no existen",
+      slug: "los-lunes-no-existen",
+      foto: "/bandas-fotos/los-lunes-no-existen.jpg",  alt: "banda de rock los lunes no existen",
+      genero: "Rock rioplatense/pop rock",
+  
+    },
+
     
   ];
